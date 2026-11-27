@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>应用系统开发交付平台 · 安装</title>
+<style>
+:root{--bg:#0b1220;--card:#151f33;--fg:#e6edf7;--dim:#93a4bd;--acc:#2f7cf6}
+*{box-sizing:border-box}
+body{margin:0;background:linear-gradient(160deg,#0b1220,#132038 60%,#0b1220);color:var(--fg);
+font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:18px}
+.card{width:100%;max-width:460px;background:var(--card);border:1px solid #22314c;border-radius:18px;padding:26px 22px;box-shadow:0 18px 50px rgba(0,0,0,.45)}
+.badge{display:inline-block;font-size:12px;color:#8fd3a8;border:1px solid #2c5a41;background:#12291f;padding:3px 9px;border-radius:999px}
+h1{font-size:19px;margin:12px 0 6px}
+.sub{color:var(--dim);font-size:13px;line-height:1.7}
+.btn{display:block;text-align:center;text-decoration:none;background:var(--acc);color:#fff;font-weight:600;
+padding:15px;border-radius:12px;margin:20px 0 10px;font-size:16px}
+.btn:active{opacity:.85}
+.meta{color:var(--dim);font-size:12px;line-height:1.9;border-top:1px solid #22314c;margin-top:16px;padding-top:14px}
+.meta b{color:#cfdcef}
+</style></head>
+<body><div class="card">
+  <span class="badge">企业签名已内置</span>
+  <h1>应用系统开发交付平台</h1>
+  <div class="sub">iOS 客户端 · 连接服务器后登录使用（管理员 / 学生同一套账号）</div>
+  <a class="btn" id="go" href="itms-services://?action=download-manifest&url=https://txr061531.github.io/adp-ios-dist/manifest.plist">立即安装到 iPhone</a>
+  <div class="sub">请用 <b>Safari</b> 打开本页；微信 / 抖音内置浏览器不支持安装。</div>
+  <div class="meta">
+    <b>版本：</b>2.2.0（动态联网版）<br>
+    <b>包名：</b>com.tengxingran.adp<br>
+    <b>签名：</b>企业证书（National Oilwell Varco, Inc.）· 描述文件 2027-01-26 到期<br>
+    <b>安装后：</b>设置 → 通用 → VPN与设备管理 → 信任企业级开发者<br>
+    <b>安卓 / 电脑版：</b>另附离线安装包
+  </div>
+</div>
+<script>
+  document.getElementById('go').addEventListener('click', function(e){
+    if (location.protocol === 'https:') return;
+    e.preventDefault(); alert('请用 https 或 Safari 重新打开本页');
+  });
+</script>
+</body></html>
