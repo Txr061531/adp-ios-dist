@@ -9,21 +9,21 @@
       <array>
         <dict>
           <key>kind</key>
-          <string>software-package</string>
+          <string>software-package</key>
           <key>url</key>
-          <string>https://txr061531.github.io/adp-ios-dist/AdpDynamic-2.2.0.ipa</string>
+          <string>https://txr061531.github.io/adp-ios-dist/AdpDynamic-5.0.0-offline.ipa</string>
         </dict>
       </array>
       <key>metadata</key>
       <dict>
         <key>bundle-identifier</key>
-        <string>com.tengxingran.adp</string>
+        <string>com.txr.adp</string>
         <key>bundle-version</key>
-        <string>2.2.0</string>
+        <string>5.0.0</string>
         <key>kind</key>
-        <string>software</string>
+        <string>software</key>
         <key>title</key>
-        <string>应用系统开发交付平台</string>
+        <string>应用系统开发交付平台 5.0.0</string>
       </dict>
     </dict>
   </array>
